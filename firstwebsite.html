@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 30px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            background: white;
+            color: #764ba2;
+        }
+
+        button:hover {
+            background: #ddd;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    🚀 My First Website
+</header>
+
+<section>
+    <p>This website was made using only Notepad!</p>
+    <button onclick="sayHello()">Click Me</button>
+</section>
+
+<footer>
+    © 2026 | Made by Priyam
+</footer>
+
+<script>
+    function sayHello() {
+        alert("Hello! You just clicked a button 😄");
+    }
+</script>
+
+</body>
+</html>
